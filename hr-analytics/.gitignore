@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+outputs/hr.db
+*.DS_Store
+.vscode/
